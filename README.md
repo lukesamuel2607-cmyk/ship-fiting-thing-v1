@@ -1,5 +1,9 @@
 # Vector Fault
 
+[click link play](https://lukesamuel2607-cmyk.github.io/ship-fiting-thing-v1/)
+
+Browser controls: **B** for free fire and **D** for a duel. Click the game once to start.
+
 Vector Fault is a 2D spacecraft combat game about flying a damaged vehicle by hand. Each number key controls a single thruster. Losing a booster takes two controls offline and changes the way every remaining thruster turns the ship.
 
 ![Free-fire mode showing a port booster separating from the target](flight.png)

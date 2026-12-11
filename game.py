@@ -284,7 +284,7 @@ class Display:
                 'Tap 1–8 to latch individual thrusters on or off.',
                 'Counter-thrust to stop drifting or spinning.',
                 'Hold Space to fire. A direct hit can strip away your controls.',
-            ), 'F1  Start duel       F2  Start free fire',
+            ), 'D  Start duel       B  Start free fire',
                 'ENTER  Start duel' if overlay == 'intro' else 'H or ENTER  Return to flight')
         elif overlay == 'pause':
             self.modal('Flight paused', ('Thrusters retain their current switch positions.',),
@@ -326,9 +326,9 @@ class Game:
             self.match.fire_order = False
         elif event.type == pg.KEYDOWN:
             key = event.key
-            if key == pg.K_F1 or (key == pg.K_RETURN and self.overlay == 'intro'):
+            if key in (pg.K_F1, pg.K_d) or (key == pg.K_RETURN and self.overlay == 'intro'):
                 self.reset(False)
-            elif key == pg.K_F2:
+            elif key in (pg.K_F2, pg.K_b):
                 self.reset(True)
             elif key == pg.K_r and self.overlay != 'intro':
                 self.reset(self.match.practice)
